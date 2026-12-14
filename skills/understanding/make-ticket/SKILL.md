@@ -1,6 +1,8 @@
 ---
 name: make-ticket
 description: Draft a ticket body that captures intent — the problem, the wanted outcome, who and what it touches, the constraints, and what is still unknown — instead of a solution. Use when the user asks to write a ticket or issue, file something in Linear, turn an idea, problem, or discussion into a trackable item, or rewrite an existing ticket ("write a ticket for this", "make a Linear issue", "티켓 써줘", "이슈로 만들어줘", "리니어에 올려줘", "이거 티켓 형식으로 정리해줘"). Grounds the ticket in the repo, leaves unknowns as open questions rather than guesses, and files it when a tracker is available.
+references:
+  - https://academy.claude.com/courses/ai-native-sdlc-playbook/capture-intent
 ---
 
 # make-ticket

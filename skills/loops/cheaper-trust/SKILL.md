@@ -1,6 +1,9 @@
 ---
 name: cheaper-trust
 description: Find where trust in agent output can be bought at a lower running cost, and propose the moves. Uses the cost-trust pyramid (codebase → static analysis → verification → prose → human review) to find trust currently held by an expensive layer (human review, prose rules) that a cheaper layer (code structure, lint, types, tests, hooks, CI) could hold instead. Use when the user invokes /cheaper-trust or asks things like "find rules we could move to a cheaper layer", "can this rule be a lint rule?", "reviewers keep making the same comment", "slim down AGENTS.md / CLAUDE.md", "how do I trust my agents more", "신뢰를 더 싸게", "더 싼 층으로 옮길 거 찾아줘", "이 규칙 린트로 못 바꿔?", "리뷰에서 매번 같은 지적 나오는데". Works on a repository, a notes vault, skills, or agent memory. Proposes only; implements after approval.
+references:
+  - https://www.youtube.com/watch?v=O_zcc6Xl12g
+  - https://github.com/cursor/plugins/tree/main/pstack
 ---
 
 # cheaper-trust
