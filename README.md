@@ -10,6 +10,9 @@ Switching between projects is expensive in two ways: every project runs a differ
 
 ## Philosophy
 
+**Your workflow is yours to define and assemble.**
+How you work — where you start, what you check, when you stop — is personal, and it changes as your work does. No skill pack should decide it for you. So these skills are parts, not a pipeline: each does one job, stands on its own, and assumes no other skill ran before it or will run after it. Which ones you reach for, in what order, and whether at all is up to you. Where a skill needs judgment written down, such as a loop's rules, it records yours instead of shipping its own.
+
 **Ship only decisions you understand.**
 The AI era makes projects cheap to start and independent contexts easy to switch between — working across many projects is the new normal. It also fills every one of those projects with AI-assisted contributions, so understanding decays even in codebases you work on yourself. But a decision deserves to land in a codebase only when it was made with sufficient understanding. So these skills exist to raise your understanding of every project you contribute to — up to the level the work at hand demands.
 

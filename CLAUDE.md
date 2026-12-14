@@ -4,6 +4,8 @@ A **personal** agent skill pack, organized into bucket folders under `skills/`. 
 
 The whole pack must demand no study: the user is here for their own work, not to learn this pack. Every skill must respond to plain language, explain itself in the moment, and never assume the user knows its rules, state layout, or name — plain language alone must be enough to reach it. SKILL.md guides instruct the *agent*, never the user; a skill that only pays off for users who read its guide is broken.
 
+The workflow belongs to the user: the pack supplies parts, never a pipeline. Each skill does one job, is reachable on its own, and never requires another skill to run before or after it — offering a next step is fine, requiring one is not. Where a skill encodes judgment, it records the user's (as a loop's rules do) instead of shipping a fixed opinion.
+
 ## Buckets
 
 ### `understanding/` — moving between projects without losing understanding
