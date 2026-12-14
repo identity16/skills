@@ -32,6 +32,18 @@ for (const bucket of dirs("skills")) {
     if (declared !== name) failures.push(`${path}: frontmatter name is "${declared}", expected "${name}"`);
     if (!/^description:\s*\S/m.test(frontmatter)) failures.push(`${path}: description is missing`);
 
+    // A borrowed concept must say where it came from, as URLs a reader can follow.
+    const references = frontmatter.match(/^references:(.*)((?:\n[ \t]+.*)*)/m);
+    if (references) {
+      const items = references[2].split("\n").filter((line) => line.trim());
+      if (references[1].trim() || items.length === 0) {
+        failures.push(`${path}: references must be a list of URLs`);
+      }
+      for (const item of items) {
+        if (!/^\s+- https?:\/\/\S+$/.test(item)) failures.push(`${path}: reference "${item.trim()}" is not a "- <url>" item`);
+      }
+    }
+
     if (bucketReadme !== null && !bucketReadme.includes(`(./${name}/SKILL.md)`)) {
       failures.push(`${bucketReadmePath} does not link ${name}`);
     }

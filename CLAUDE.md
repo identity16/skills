@@ -33,6 +33,7 @@ The premise: "it works" is a claim until a run backs it, and a run is only worth
 - `skills/<bucket>/<name>/SKILL.md`; directory name = frontmatter `name`.
 - Each bucket has a `README.md` listing its skills, one line each, linked to their `SKILL.md`.
 - All skills and docs in this repo are written in English. Exception: `README.ko.md` is the Korean translation of the README — keep the two in sync when the README changes.
+- A skill that borrows a concept from another skill, a talk, or a doc lists each source as a URL under frontmatter `references:`, and says in one line of its body what it borrowed. Leave the field out until the source is confirmed.
 - Skills that must only be invoked explicitly by the user get `disable-model-invocation: true`.
 - Personal-state contracts are duplicated because installed skills cannot reliably reference each other's files — when changing one, update every copy: `loops/` (file layout and schemas) in `make-loop` and `maintain-loop`.
 
