@@ -2,7 +2,7 @@
 
 English | [한국어](./README.ko.md)
 
-Personal agent skills, grouped by theme: keeping your grip on many projects at once, turning recurring judgments into feedback loops, and backing "it works" with runs anyone can repeat. Installable with the [Skills CLI](https://github.com/vercel-labs/skills); works in both Claude Code and Codex.
+Personal agent skills, grouped by theme: keeping your grip on many projects at once, turning recurring judgments into feedback loops, backing "it works" with runs anyone can repeat, and writing about your own work from facts you can defend. Installable with the [Skills CLI](https://github.com/vercel-labs/skills); works in both Claude Code and Codex.
 
 ## Why
 
@@ -59,6 +59,14 @@ For checks you would otherwise do by hand on a phone or a browser. Devices, test
 | Skill | What it does |
 |---|---|
 | `smoke` | Sets up and runs smoke tests on one deep module, the Smoke Run: you write a device, the cases (test data) a scenario needs, and its steps; the run provisions, sets up, executes, and releases in reverse order — even on failure, Ctrl-C, or a crash, whose leftovers the next run cleans up. |
+
+### `writing/` — write about your own work from facts you can defend
+
+For career and performance documents, where every claim may have to be explained in person. Facts are checked against the original record first, then the text is refined step by step, and nothing is settled until you confirm it. See [`skills/writing/`](./skills/writing/README.md).
+
+| Skill | What it does |
+|---|---|
+| `career-writing` | Writes and refines resumes, career descriptions, and performance self-reviews. Checks facts, credit, and what each metric measures against notes, code, and PRs, separating your contribution from the team's; then works one item at a time, moving on only when you confirm. Adapts to the reader — internal terms translated and a job posting cross-checked for a resume, timeline and internal evidence kept for a review — and can typeset a PDF, inspecting every page without changing a word. |
 
 ## Install
 

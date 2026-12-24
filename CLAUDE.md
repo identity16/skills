@@ -22,6 +22,10 @@ The premise: a recurring judgment should be delegated no faster than the reasons
 
 The premise: "it works" is a claim until a run backs it, and a run is only worth trusting if it can be repeated unattended — devices, data, and cleanup handled by code, not by hand. Every skill here must make such runs cheaper to set up and safer to repeat. A skill that checks by eyeballing, or leaves state behind for a human to clean, does not belong in this bucket.
 
+### `writing/` — documents about your own work that you can defend
+
+The premise: a document about someone's career or results is worth only as much as the claims its author can back up in person. Every skill here must start from facts checked against the original record, hold a clear point of view about what the reader needs, and refine step by step with the user confirming each part. A skill that produces polished prose in one shot, without verifying the claims or leaving the judgment to the user, does not belong in this bucket.
+
 ## Invariants
 
 1. **Zero traces in target projects.** No skill may leave any sign of this pack — its settings or its existence — in a target project's files (including `.gitignore`), commits, PRs, or issues. All state goes to a personal directory the user owns. The why: working styles differ and these skills won't fit everyone, so non-users must never hit a "what is this?" artifact — the only trace worth leaving is the work itself.
