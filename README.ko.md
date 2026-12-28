@@ -40,6 +40,7 @@ AI 시대에는 새 프로젝트를 쉽게 만들 수 있고, 완전히 독립�
 | `explain` | 변경을 내가 방어할 수 있을 때까지 설명합니다 — 그 변경이 없을 때 무엇이 문제였는지, 어떤 결정이 어떤 대안을 이겼는지, 그 전제가 흔들리면 무엇이 깨지는지 — 추측한 근거가 아니라 레포의 기록에 기반해서. 코드가 스스로 말하지 못한 것은 코드를 고치는 일로 되돌아갑니다. |
 | `depth-check` | 본격적인 작업 전에 그 일이 요구하는 이해 수준을 계산합니다 — 영역별로 동작 모델·계약·인지 중 어느 수준이 필요한지 매기고, 이미 아는 것을 빼서, 코딩 전에 답해야 할 짧은 질문 목록을 만듭니다. |
 | `make-ticket` | 해결책이 아니라 의도를 담은 티켓 본문을 씁니다 — 문제, 원하는 결과, 영향받는 사용자와 시스템, 제약, 열린 질문. 레포에 근거해 채우고, 모르는 것은 추측 대신 열린 질문으로 남기며, 트래커가 연결돼 있으면 Linear에 바로 올립니다. (형식은 Anthropic의 AI-native SDLC playbook에서 영감을 받았습니다.) |
+| `codebase-principles` | Assesses code structure, static analysis, automated verification, and documentation against 30 principles in a Korean rubric. Shows the evidence for each rating, what can go wrong, and how to fix it. |
 
 ### `loops/` — 반복되는 판단을, 이유를 적어 가며 위임하기
 

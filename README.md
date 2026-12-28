@@ -40,6 +40,7 @@ Skills that raise your understanding of the project at hand, reached for when th
 | `explain` | Explains a change until you could defend it — the problem behind it, the decisions and what they beat, and what breaks if their assumptions shift — grounded in the repo's record rather than a guessed rationale. Whatever the code failed to say for itself becomes a fix to the code. |
 | `depth-check` | Before a nontrivial task, computes how much understanding the work demands — working model, contract, or mere awareness per area — subtracts what you already know, and emits the short list of questions to answer before coding. |
 | `make-ticket` | Drafts a ticket body that records intent, not a solution — problem, wanted outcome, affected users and systems, constraints, open questions. Grounds it in the repo, leaves unknowns as questions rather than guesses, and files it to Linear when a tracker is connected. (Format inspired by Anthropic's AI-native SDLC playbook.) |
+| `codebase-principles` | Assesses code structure, static analysis, automated verification, and documentation against 30 principles in a Korean rubric. Shows the evidence for each rating, what can go wrong, and how to fix it. |
 
 ### `loops/` — delegate a recurring judgment by writing down why
 
