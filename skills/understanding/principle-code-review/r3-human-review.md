@@ -14,7 +14,7 @@ Human review resolves decisions that still need human judgment after AI review. 
 | Needs Improvement | 1 unnecessary human review and no missed exceptions (e.g. a copy edit waits for approval) |
 | Poor | 2 or more unnecessary reviews or any missed exception (e.g. a destructive migration merges without human review) |
 
-### Principle R3.2. Focus human review on decisions that automated checks have not settled
+### Principle R3.2. Do not re-verify what static analysis, tests, and AI review already checked
 
 - **If not followed:** Rechecking covered cases leaves less time for product direction, architecture trade-offs, and domain intent.
 - **How to measure:** Count human review requests that repeat a conclusion already established by static analysis, tests, or AI review on the same revision. Match the exact behavior and inputs. A new domain constraint or evidence that a check is incomplete is a separate question.

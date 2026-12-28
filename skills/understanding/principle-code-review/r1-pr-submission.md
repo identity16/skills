@@ -2,11 +2,11 @@
 
 A reviewer should be able to tell why a PR exists, follow the change to the end, and know what a revert would leave behind.
 
-### Principle R1.1. Keep the diff small enough to review for one purpose
+### Principle R1.1. Single purpose and reviewable diff size
 
 - **If not followed:** Unrelated edits hide behavior changes, and a reviewer who stops halfway can miss a change to a shared caller.
 - **How to measure:** Count review units. Group hunks by independently shippable purpose, separating unrelated refactoring and formatting. For each group count one unit per 400 lines added or deleted, rounding up. Exclude reproducible generated output. Keep tests with the behavior they verify.
-- **Fix:** Split unrelated work into separate PRs. For a large change, land independently testable steps.
+- **Fix:** Keep each PR focused on one clear purpose. Split unrelated work into separate PRs. For a large change, land independently testable steps.
 
 | Rating | Criterion |
 |---|---|

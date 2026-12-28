@@ -51,9 +51,9 @@ Read only the stage files the assessment needs. Load all three only for a full a
 
 | Stage | File | Principles |
 |---|---|---|
-| R1. PR Submission | [r1-pr-submission.md](./r1-pr-submission.md) | R1.1 Keep the diff small enough to review for one purpose<br>R1.2 Explain why, what changed, and how it was verified in the PR body<br>R1.3 Keep the PR description aligned with the final diff<br>R1.4 Organize commits into meaningful, revertible units under any merge strategy<br>R1.5 State whether a revert suffices and identify irreversible changes |
-| R2. AI Review | [r2-ai-review.md](./r2-ai-review.md) | R2.1 Catch intent mismatches and unintended side effects<br>R2.2 Catch reachable edge cases<br>R2.3 Flag out-of-scope and irreversible changes<br>R2.4 Catch trade-offs that lack agreement from the responsible owner<br>R2.5 Exclude noise from review comments<br>R2.6 Repeat AI review until zero substantive findings remain without duplicate or non-review comments |
-| R3. Human Review | [r3-human-review.md](./r3-human-review.md) | R3.1 Reserve human review for irreversible changes, high risk, or unagreed trade-offs<br>R3.2 Focus human review on decisions that automated checks have not settled<br>R3.3 Promote repeated human findings into earlier checks |
+| R1. PR Submission | [r1-pr-submission.md](./r1-pr-submission.md) | R1.1 Single purpose and reviewable diff size<br>R1.2 Explain why, what changed, and how it was verified in the PR body<br>R1.3 Keep the PR description aligned with the final diff<br>R1.4 Organize commits into meaningful, revertible units under any merge strategy<br>R1.5 State whether a revert suffices and identify irreversible changes |
+| R2. AI Review | [r2-ai-review.md](./r2-ai-review.md) | R2.1 Catch intent mismatches and unintended side effects<br>R2.2 Catch actually reachable edge cases<br>R2.3 Flag out-of-scope and irreversible changes<br>R2.4 Catch trade-offs that lack agreement from the responsible owner<br>R2.5 Exclude noise comments<br>R2.6 Repeat AI review until zero substantive findings remain without duplicate or non-review comments |
+| R3. Human Review | [r3-human-review.md](./r3-human-review.md) | R3.1 Reserve human review for irreversible changes, high risk, or unagreed trade-offs<br>R3.2 Do not re-verify what static analysis, tests, and AI review already checked<br>R3.3 Promote repeated human findings into earlier checks |
 
 Routing hints:
 - PR scope, body, diff size, commit history, rollback → R1.

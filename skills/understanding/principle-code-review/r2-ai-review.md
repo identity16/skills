@@ -14,7 +14,7 @@ AI review checks the change against its intent and the paths it can actually tak
 | Needs Improvement | 1 miss (e.g. a shared cache now returns another user's preferences) |
 | Poor | 2 or more misses (e.g. an extra charge and a broken caller) |
 
-### Principle R2.2. Catch reachable edge cases
+### Principle R2.2. Catch actually reachable edge cases
 
 - **If not followed:** The normal path works while retries, concurrent calls, or boundary inputs corrupt state.
 - **How to measure:** Trace failure paths, possible interleavings, and boundary values from real entry points. Count defects missed by AI review for which a test or execution trace shows a permitted input or schedule and a wrong result.
@@ -29,14 +29,14 @@ AI review checks the change against its intent and the paths it can actually tak
 ### Principle R2.3. Flag out-of-scope and irreversible changes
 
 - **If not followed:** An unrelated edit can land unnoticed, or a rollback can leave permanent data changes.
-- **How to measure:** Compare each change with the request and trace what survives a simple `revert`. Count changes for which AI review missed an applicable scope or rollback warning, once per change. Use R1.3 and R1.4 for separate checks of the body and commit log.
-- **Fix:** Point to the unrelated hunk or surviving effect and request separation or an explicit recovery plan.
+- **How to measure:** Compare each change with the request and trace what survives a simple `revert`. Count changes for which AI review missed an applicable scope or rollback warning, once per change. Compare the PR body with the final diff and inspect the commit log before squashing. Add one miss for each body mismatch or junk commit (e.g. `wip` or `fix`) that AI review failed to flag. R1.3 and R1.4 rate the submission itself.
+- **Fix:** Point to the unrelated hunk or surviving effect and request separation or an explicit recovery plan. Cite stale claims and junk commits so the author can update the body and clean up the log.
 
 | Rating | Criterion |
 |---|---|
 | Good | 0 misses (e.g. AI review identified a destructive migration before merge) |
 | Needs Improvement | 1 miss (e.g. an unrelated change to default permissions) |
-| Poor | 2 or more misses (e.g. an unrelated rename and an irreversible data backfill) |
+| Poor | 2 or more misses (e.g. a stale rollback claim and a `wip` commit that AI review overlooked) |
 
 ### Principle R2.4. Catch trade-offs that lack agreement from the responsible owner
 
@@ -50,7 +50,7 @@ AI review checks the change against its intent and the paths it can actually tak
 | Needs Improvement | 1 miss (e.g. a cache adds stale results against a freshness requirement without agreement) |
 | Poor | 2 or more misses (e.g. both a freshness compromise and a dependency the maintainer ruled out) |
 
-### Principle R2.5. Exclude noise from review comments
+### Principle R2.5. Exclude noise comments
 
 - **If not followed:** Authors spend review cycles disproving impossible failures and sorting preferences from defects.
 - **How to measure:** Count distinct posted findings that misread the code, express only taste or a `consider` suggestion, assume an unreachable path, or report an unrelated pre-existing problem. Check the base revision, input constraints, and external guarantees. Exempt high-impact existing defects such as a confirmed authorization bypass.
