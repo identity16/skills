@@ -11,7 +11,7 @@ This rubric defines, as single-criterion principles, the state of a codebase whe
 
 ## Inspired by Poteto Pyramid
 
-The rubric covers the principles built into the codebase, L1–L4 (codebase → static analysis → automated verification → guidance and docs). The pre-merge review that a change (PR) goes through after passing them (AI first-review loop → final human review) is kept in a separate review-principles document.
+The rubric covers the principles built into the codebase, L1–L4 (codebase → static analysis → automated verification → guidance and docs). The pre-merge review that a change (PR) goes through after passing them is covered by the separate [\`principle-code-review\`](../principle-code-review/SKILL.md) skill: an AI review loop repeats until no substantive findings remain, then a rollbackable change with no exception merges directly, and only irreversible, high-risk, or unagreed trade-off changes go through human review before merge.
 
 ```text
                  Built into the codebase (L1–L4)
@@ -35,16 +35,28 @@ Cost ↑  │   architecture · deep modules · types ·   │   │ determinist
 - - - - - - - - - - - - - - -│- - - - - - - - - - - - - - - -
                              ▼  PR that passed L1–L4
 
-  ┌──────── Pre-merge Review (PR Review Gate — separate review principles) ────────┐
-  │                                                                              │
-  │   ┌──────────────────┐        ┌────────────────┐        ┌──────┐            │
-  │   │  AI first review  │ ─────▶ │  Final human   │ ─────▶ │ Merge│            │
-  │   │ independent ·     │        │  review        │        └──────┘            │
-  │   │ bugs/security     │        │  minimized     │                             │
-  │   └────────┬─────────┘        └────────────────┘                             │
-  │            │  ↺ repeat until no findings                                     │
-  │            └──────────┘                                                      │
-  └──────────────────────────────────────────────────────────────────────────────┘
+  ┌──── Pre-merge Review (PR Review Gate — principle-code-review) ───────────────────┐
+  │                                                                                  │
+  │                    ┌─────────────┐                                               │
+  │                    │  AI review  │◀────┐                                         │
+  │                    └──────┬──────┘     │                                         │
+  │                           ├────────────┘ ↺ repeat until 0 substantive findings   │
+  │                           │                                                      │
+  │                           ▼                                                      │
+  │      ┌────────────────────┴────────────────────────┐                             │
+  │      │                                             │                             │
+  │      │ Rollbackable, no exception                  │ Irreversible, high-risk,    │
+  │      │                                             │ or unagreed trade-off       │
+  │      │                                             ▼                             │
+  │      │                                    ┌────────────────┐                     │
+  │      │                                    │  Human review  │                     │
+  │      │                                    └────────┬───────┘                     │
+  │      ▼                                             │                             │
+  │  ┌───────┐                                         │                             │
+  │  │ Merge │◀────────────────────────────────────────┘                             │
+  │  └───────┘                                                                       │
+  │                                                                                  │
+  └──────────────────────────────────────────────────────────────────────────────────┘
 
   Inspired by Poteto Pyramid — Lauren Tan (@poteto)
 ```
