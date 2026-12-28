@@ -41,6 +41,7 @@ AI 시대에는 새 프로젝트를 쉽게 만들 수 있고, 완전히 독립�
 | `depth-check` | 본격적인 작업 전에 그 일이 요구하는 이해 수준을 계산합니다 — 영역별로 동작 모델·계약·인지 중 어느 수준이 필요한지 매기고, 이미 아는 것을 빼서, 코딩 전에 답해야 할 짧은 질문 목록을 만듭니다. |
 | `make-ticket` | 해결책이 아니라 의도를 담은 티켓 본문을 씁니다 — 문제, 원하는 결과, 영향받는 사용자와 시스템, 제약, 열린 질문. 레포에 근거해 채우고, 모르는 것은 추측 대신 열린 질문으로 남기며, 트래커가 연결돼 있으면 Linear에 바로 올립니다. (형식은 Anthropic의 AI-native SDLC playbook에서 영감을 받았습니다.) |
 | [`principle-codebase`](./skills/understanding/principle-codebase/SKILL.md) | 코드 구조, 정적 분석, 자동 검증, 지침과 문서를 30개 원칙으로 진단합니다. 진단 범위에 해당하는 층만 읽고 각 판정의 근거와 위험, 개선 방법을 설명합니다. |
+| [`principle-code-review`](./skills/understanding/principle-code-review/SKILL.md) | PR 제출, AI 리뷰, 사람의 리뷰를 14개 원칙으로 진단합니다. 진단 범위에 해당하는 단계만 읽고 각 판정의 근거와 위험, 개선 방법을 설명합니다. |
 
 ### `loops/` — 반복되는 판단을, 이유를 적어 가며 위임하기
 
