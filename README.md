@@ -39,8 +39,9 @@ Skills that raise your understanding of the project at hand, reached for when th
 | `why` | Excavates why a piece of code is the way it is — blame → commits → PRs → issues — and answers with evidence, never a guess. A cold trail becomes a proposal to restore the lost context as a comment. |
 | `explain` | Explains a change until you could defend it — the problem behind it, the decisions and what they beat, and what breaks if their assumptions shift — grounded in the repo's record rather than a guessed rationale. Whatever the code failed to say for itself becomes a fix to the code. |
 | `depth-check` | Before a nontrivial task, computes how much understanding the work demands — working model, contract, or mere awareness per area — subtracts what you already know, and emits the short list of questions to answer before coding. |
-| `make-ticket` | Drafts a ticket body that records intent, not a solution — problem, wanted outcome, affected users and systems, constraints, open questions. Grounds it in the repo, leaves unknowns as questions rather than guesses, and files it to Linear when a tracker is connected. (Format inspired by Anthropic's AI-native SDLC playbook.) |
+| `make-ticket` | Writes a ticket body that records intent, not a solution — problem, wanted outcome, affected users and systems, constraints, open questions. Grounds it in the repo, leaves unknowns as questions rather than guesses, and files it to Linear when a tracker is connected. (Format inspired by Anthropic's AI-native SDLC playbook.) |
 | [`principle-codebase`](./skills/understanding/principle-codebase/SKILL.md) | Assesses code structure, static analysis, automated verification, and documentation against 30 principles. Reads only the layers in scope and explains each rating with evidence, risks, and suggested fixes. |
+| [`principle-code-review`](./skills/understanding/principle-code-review/SKILL.md) | Assesses PR submission, AI review, and human review against 14 principles. Reads only the stages in scope and explains each rating with evidence, risks, and suggested fixes. |
 
 ### `loops/` — delegate a recurring judgment by writing down why
 
