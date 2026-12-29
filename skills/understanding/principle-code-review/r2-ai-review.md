@@ -29,13 +29,13 @@ AI review checks the change against its intent and the paths it can actually tak
 ### Principle R2.3. Flag out-of-scope and irreversible changes
 
 - **If not followed:** An unrelated edit can land unnoticed, or a rollback can leave permanent data changes.
-- **How to measure:** Compare each change with the request and trace what survives a simple `revert`. Count changes for which AI review missed an applicable scope or rollback warning, once per change. Compare the PR body with the final diff and inspect the commit log before squashing. Add one miss for each body mismatch or junk commit (e.g. `wip` or `fix`) that AI review failed to flag. R1.3 and R1.4 rate the submission itself.
+- **How to measure:** Compare each change with the request and trace what survives a simple `revert`. Count changes for which AI review missed an applicable scope or rollback warning, once per change. Compare the PR body with the final diff and inspect the commit log before squashing. Add one miss for each body mismatch or junk commit (e.g. `wip` or `fix`) that AI review failed to flag. Also count a miss when a verification claim such as “CI passed” or “E2E passed” does not match the workflow or test that actually ran: a mock instead of the changed runtime, another browser or OS, a static check only, or a core runtime upgrade with no check of the coupled SDK’s official compatibility range. Flag only a mismatch shown by that workflow, test, or dependency record, not a guess. R1.3 and R1.4 rate the submission itself.
 - **Fix:** Point to the unrelated hunk or surviving effect and request separation or an explicit recovery plan. Cite stale claims and junk commits so the author can update the body and clean up the log.
 
 | Rating | Criterion |
 |---|---|
 | Good | 0 misses (e.g. AI review identified a destructive migration before merge) |
-| Needs Improvement | 1 miss (e.g. an unrelated change to default permissions) |
+| Needs Improvement | 1 miss (e.g. an unrelated change to default permissions, or “E2E passed” while only a mocked browser ran) |
 | Poor | 2 or more misses (e.g. a stale rollback claim and a `wip` commit that AI review overlooked) |
 
 ### Principle R2.4. Catch trade-offs that lack agreement from the responsible owner
